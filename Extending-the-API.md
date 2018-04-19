@@ -1,3 +1,5 @@
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+
 ## Extending the API
 There are several ways to modify or add to the functionality of the API. All modifications should be built as .dll files and placed in the **addin** folder (see section covering folder structure). This includes standard Enova class extensions; for example WebFoundation.Core.Dll would be placed in this folder if WebFoundation is being used, as well as any custom product/order/cart/etc. type libraries.  
 
