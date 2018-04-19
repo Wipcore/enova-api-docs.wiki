@@ -1,3 +1,5 @@
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+
 ## Authentication
 Many resources in the API are protected and require a valid login before they can be accessed. For example, listing customers and orders can only be done as an administrator, while a customer can only see orders, carts and other information that belongs to itself.
 
