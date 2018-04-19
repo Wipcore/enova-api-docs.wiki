@@ -118,7 +118,7 @@ WIKIDOC TOCXSL -->
 <!-- end of wikidoc config section -->
 
 
-![Wipcore](https://i.imgur.com/c2W9owN.png)
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
 # eNova API  
      
 ## Overview
