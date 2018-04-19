@@ -1,3 +1,5 @@
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+
 ## Using the API, Customer
 Creating or updating a customer is as simple as sending a put request to **/api/customers** with a dictionary of properties and values. Example:
 ```json
