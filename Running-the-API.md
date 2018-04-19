@@ -1,3 +1,5 @@
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+
 ## Running the API
 ### Folder structure
 When published, the API will have a folder structure like this:
