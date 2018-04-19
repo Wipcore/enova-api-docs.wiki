@@ -1,3 +1,5 @@
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+
 ## Using the API, Query
 
 ### A simple example
