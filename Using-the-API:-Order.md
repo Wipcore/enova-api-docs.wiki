@@ -2,7 +2,7 @@
 To create an order, make a put request to **/api/carts/createorder** with the model of your order, as specified under the cart section above. This request will return the ID of your new order. This ID can then be used to retrive the order with a get request: **/api/orders/mynewid**
 
 Updates to already existing orders are limited; it is not possible to change what rows are included on the order. Instead the old order should be scrapped and a new order created, since this will preserve a copy of the original order. It is possible to update the order status of the order by the status property though. Example put:
-```json
+```
 {
   "Identifier" : "myorder",
   "ShippingStatus" : "MyNewShippingStatus",
