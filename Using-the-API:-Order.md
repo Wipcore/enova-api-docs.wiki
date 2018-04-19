@@ -1,3 +1,5 @@
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+
 ## Using the API, Order
 To create an order, make a put request to **/api/carts/createorder** with the model of your order, as specified under the cart section above. This request will return the ID of your new order. This ID can then be used to retrive the order with a get request: **/api/orders/mynewid**
 
