@@ -1,7 +1,8 @@
 ## Running the API
 ### Folder structure
 When published, the API will have a folder structure like this:
-![image](./assets/images/folder-structure-api.png)
+
+![image](https://github.com/Wipcore/enova-api-docs/blob/master/folderStructure.PNG)
  
 **Addin** – This folder contains any extensions to the API. Se extension section.  
 
