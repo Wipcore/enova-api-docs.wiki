@@ -1,3 +1,5 @@
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+
 ## Using the API, Cart
 ### Request model
 To create a cart, send a put request to **/api/carts**. A cart might look like this:
