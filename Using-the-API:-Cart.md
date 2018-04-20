@@ -1,4 +1,4 @@
-![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogoAndText.png)
 
 ## Using the API, Cart
 ### Request model
@@ -118,3 +118,5 @@ As seen the server has applied the cart items, including payment, shipping and p
 Often there is a need to calculate the value of a cart without saving it to the database. Use the flag **calculateOnly=true** for this purpose. 
 
 Retriving a cart is as simple as making a get request. By default ProductItems are returned, but it’s easy to get other cart rows as well by adding for example “PaymentCartItem” to the query string: **/api/carts/mycartidentifier?Properties=+PaymentCartItem**
+
+###### _Wipcore AB | Kilsgatan 4, SE-411 04 Göteborg | T: +46 31 762 30 00 | info@wipcore.se | www.wipcore.se_
