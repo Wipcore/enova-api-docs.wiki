@@ -130,17 +130,17 @@ The Enova API is meant to provide an easy way to work with the Enova system. The
 a RESTful web service that communicates in JSON. Using the API comes
 with several advantages. 
 
-### Low coupling
+#### Low coupling
 
 Using the API to build ecommerce web sites separates the logic of ecommerce from the
 presentation, allowing logic and presentation to be developed independently from
 each other. 
 
-### Support for all kinds of clients
+#### Support for all kinds of clients
 The API facilitates reuse of logic for integration, administration, 
 mobile clients or any other purpose.
 
-### High scalability
+#### High scalability
 The API can load objects into memory once for faster processing and then serve them 
 to any client. This allows clients to restart independently and quickly. The API can 
 also be scaled to serve a specific load without affecting other parts of the system.
