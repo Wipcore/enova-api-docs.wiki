@@ -1,4 +1,4 @@
-![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogoAndText.png)
 
 ## Extending the API
 There are several ways to modify or add to the functionality of the API. All modifications should be built as .dll files and placed in the **addin** folder (see [[Running the API|Running the API]]). This includes standard Enova class extensions; for example WebFoundation.Core.Dll would be placed in this folder if WebFoundation is being used, as well as any custom product/order/cart/etc. type libraries.  
@@ -34,3 +34,5 @@ Place the new controller in **addin** as all other extension code.
 
 ### Changing Autofac registrations
 By default, all types with names that end in Mapper, Model or Service, as well as all types that implement Controller, will be registered in Autofac. That includes types in **addin-folder**. If one desires greater control over registrations one can implement `IEnovaApiModule` and write custom registration code. It is possible to specify a priority on these modules. A higher number on the priority property will mean that the module is loaded after other modules with lower priority, which makes it possible to overwrite previous registrations. The default module has a priority of 0. 
+
+###### _Wipcore AB | Kilsgatan 4, SE-411 04 Göteborg | T: +46 31 762 30 00 | info@wipcore.se | www.wipcore.se_
