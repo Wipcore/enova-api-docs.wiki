@@ -122,7 +122,7 @@ WIKIDOC TOCXSL -->
 # eNova API  
      
 ## Overview
-This document is the primary documentation of the Enova API, up to beta 2. The current
+This document is the primary documentation of the Enova API. The current
 version supports creating, reading, updating and deleting on most Enova objects.
 
 ### Purpose
