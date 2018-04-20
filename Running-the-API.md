@@ -1,4 +1,4 @@
-![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogoAndText.png)
 
 ## Running the API
 ### Folder structure
@@ -94,3 +94,5 @@ Go to URL **/NodeInfo** for information about the EnovaNode/WipclusterPeer that 
 Go to **/IsEnovaAlive** to check Enova status – it returns true if the enova system has updated its heartbeat column in the WipClusterPeer database table during the last minute. 
 
 Go to **/MonitorInfo** to get a list of performance data, such as total number of customer logins, number of sessions, number of SQL statements / second, and more. 
+
+###### _Wipcore AB | Kilsgatan 4, SE-411 04 Göteborg | T: +46 31 762 30 00 | info@wipcore.se | www.wipcore.se_
