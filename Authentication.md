@@ -1,4 +1,4 @@
-![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogoAndText.png)
 
 ## Authentication
 Many resources in the API are protected and require a valid login before they can be accessed. For example, listing customers and orders can only be done as an administrator, while a customer can only see orders, carts and other information that belongs to itself.
@@ -45,3 +45,5 @@ It is possible (but not necessary) to modify the settings for this cookie by add
 
 **UseDpapiProtection** – Protects the encryption key so that it can only be read by the  
  windows user who generated it. Requires windows 2012 or later. Set to false to disable this security.
+
+###### _Wipcore AB | Kilsgatan 4, SE-411 04 Göteborg | T: +46 31 762 30 00 | info@wipcore.se | www.wipcore.se_
