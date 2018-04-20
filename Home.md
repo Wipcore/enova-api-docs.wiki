@@ -118,7 +118,7 @@ WIKIDOC TOCXSL -->
 <!-- end of wikidoc config section -->
 
 
-![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogoAndText.png)
 # eNova API  
      
 ## Overview
@@ -153,3 +153,5 @@ also be scaled to serve a specific load without affecting other parts of the sys
 - [MVC 6.0](https://www.asp.net/mvc)
 - [NLog 4.4](http://nlog-project.org/)
 - [Swashbuckle 1.0](https://github.com/domaindrivendev/Swashbuckle)
+
+###### _Wipcore AB | Kilsgatan 4, SE-411 04 Göteborg | T: +46 31 762 30 00 | info@wipcore.se | www.wipcore.se_
