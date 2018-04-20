@@ -122,18 +122,31 @@ WIKIDOC TOCXSL -->
 # eNova API  
      
 ## Overview
-This document is the primary documentation of the Enova API, up to beta2 (2017-11-14). This current version supports creating, updating and querying for most sorts of Enova objects.
+This document is the primary documentation of the Enova API, up to beta 2. The current
+version supports creating, reading, updating and deleting on most Enova objects.
 
 ### Purpose
-The purpose of the API is to provide an easy way to work with the Enova system. The API works as a RESTful web service that receives and answers in JSON. Compared to previous methods of accessing Enova (including in-process and .NET remoting), there are several advantages with using this API. First among them is that working through the API to build ecommerce websites separates the logic of ecommerce from the presentation, and lets these different parts be developed independently. Thus the same logic (through API-calls) can be reused for integration, administration, for building mobile clients and for any other purpose. Additionally, the API can load objects into memory once for faster processing and then serve them to any and all clients, which allows the clients to restart independently and quickly. Finally, the Enova API can be scaled to serve a specific load without affecting other parts of the system.   
+The Enova API is meant to provide an easy way to work with the Enova system. The API is
+a RESTful web service that communicates in JSON. Using the API comes
+with several advantages. 
 
-In short the API is meant to provide
-- Low coupling to other systems.
-- Support for many different type of clients.
-- High scalability.
+### Low coupling
 
-### Technology
-Enova API is built upon
+Using the API to build ecommerce web sites separates the logic of ecommerce from the
+presentation, allowing logic and presentation to be developed independently from
+each other. 
+
+### Support for all kinds of clients
+The API facilitates reuse of logic for integration, administration, 
+mobile clients or any other purpose.
+
+### High scalability
+The API can load objects into memory once for faster processing and then serve them 
+to any client. This allows clients to restart independently and quickly. The API can 
+also be scaled to serve a specific load without affecting other parts of the system.
+
+### Technology stack
+
 - Enova 6.4
 - [ASP .NET Core 2.0](https://docs.microsoft.com/en-us/aspnet/core/getting-started)
 - [Autofac 4.6](https://github.com/autofac/Autofac)
