@@ -1,4 +1,4 @@
-![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogo.png)
+![Wipcore](https://github.com/Wipcore/enova-api-docs/blob/master/wipLogoAndText.png)
 
 ## Using the API, Query
 
@@ -137,3 +137,5 @@ By default the API will cache identical requests until such a time as the data r
 If cache is not desired for a specific request it’s possible to turn it off by adding cache=false. I.e: /api/products?cache=false.  
 
 “x-cache” in the response header notifies the client if the result was found in the cache or not.
+
+###### _Wipcore AB | Kilsgatan 4, SE-411 04 Göteborg | T: +46 31 762 30 00 | info@wipcore.se | www.wipcore.se_
